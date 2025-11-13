@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise for Shree! ❤️</title>
+    <style>
+        /* Peaceful Background: Light Aqua Blue */
+        body {
+            font-family: 'Times New Roman', serif;
+            background-color: #e3f2fd; /* Very light blue */
+            color: #0d47a1; /* Deep serene blue text */
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 50px 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            margin: 20px;
+        }
+        h1 {
+            color: #00bcd4; /* Aqua Header */
+            font-size: 3em;
+            margin-bottom: 5px;
+            animation: fadeIn 3s ease-in;
+        }
+        h2 {
+            color: #01579b; /* Subtitle Blue */
+            font-size: 1.6em;
+            margin-top: 5px;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        .photo-container {
+            margin: 20px 0;
+        }
+        .anniversary-photo {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 5px solid #4fc3f7; /* Light Blue Border */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            animation: slideIn 2s ease-out;
+        }
+        .date-text {
+            color: #0288d1;
+            font-size: 1.2em;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 25px;
+        }
+        /* Special Animated Button */
+        .special-button {
+            display: inline-block;
+            background-color: #00bcd4; /* Aqua Button */
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-top: 30px;
+            transition: background-color 0.3s;
+            animation: pulse 2s infinite; 
+            border: none;
+            cursor: pointer;
+        }
+        .special-button:hover {
+            background-color: #00838f;
+        }
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 188, 212, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(0, 188, 212, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 188, 212, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Happy 1st Anniversary, Shree! <span style="color: #00bcd4;">💙</span></h1>
+        
+        <span class="date-text">November 14, 2024</span>
+        
+        <h2>From Your Favourite Golgappa!</h2>
+
+        <div class="photo-container">
+            <img src="photo.jpg" alt="A photo of Shree and Tujha Golgappa" class="anniversary-photo">
+        </div>
+        
+        <p style="color: #0d47a1; font-size: 1.1em; margin-top: 30px;">
+            This is only the beginning of your surprise...
+        </p>
+        
+        <a href="message.html" class="special-button">
+            Open My Love Letter <span style="font-size: 1.5em;">✉️</span>
+        </a>
+    </div>
+
+</body>
+</html>
